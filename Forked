@@ -7904,7 +7904,7 @@ function Library:CreateWindow(WindowInfo)
         Window:SetSidebarWidth(WindowInfo.SidebarCompactWidth)
     end
     if WindowInfo.AutoShow then
-        task.spawn(Library.Toggle)
+        task.defer(Library.Toggle)
     end
 
     if Library.IsMobile then
